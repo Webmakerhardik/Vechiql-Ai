@@ -1,7 +1,9 @@
+
 import { getDashboardData } from "@/actions/admin";
 import { Dashboard } from "./_components/dashboard";
 
 export const dynamic = "force-dynamic";
+export const revalidate = 0;
 
 export const metadata = {
   title: "Dashboard | Vehiql Admin",
@@ -13,7 +15,10 @@ export default async function AdminDashboardPage() {
 
   return (
     <div className="p-6">
-      <h1 className="text-2xl font-bold mb-6">Dashboard</h1>
+      <h1 className="text-2xl font-bold mb-6">
+        Dashboard
+      </h1>
+
       <Dashboard initialData={dashboardData} />
     </div>
   );
